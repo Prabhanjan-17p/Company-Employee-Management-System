@@ -1,0 +1,17 @@
+# Eclipse files
+Backend/.metadata/
+*.log
+*.dat
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node / React
+node_modules/
+dist/
+/.metadata/
+
+
+# SonarLint
+.sonarlint/
